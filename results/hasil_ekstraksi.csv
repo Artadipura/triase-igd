@@ -1,0 +1,301 @@
+id,keluhan,durasi_jam,td_sistolik,td_diastolik,nadi,rr,suhu,spo2,gcs,triase
+IGD001,batuk|demam|penurunan kesadaran,5,108.0,83.0,98.0,25.0,37.9,,,kuning
+IGD002,muntah|nyeri perut,168,120.0,75.0,81.0,20.0,36.5,100.0,,hijau
+IGD003,kejang|luka/trauma,6,116.0,67.0,86.0,40.0,36.6,97.0,15.0,merah
+IGD004,luka/trauma|sesak napas,2,139.0,66.0,101.0,28.0,37.5,96.0,14.0,kuning
+IGD005,penurunan kesadaran|sesak napas,48,75.0,48.0,94.0,16.0,37.7,98.0,15.0,merah
+IGD006,pusing,120,116.0,62.0,,,37.4,99.0,15.0,hijau
+IGD007,batuk|demam,120,119.0,85.0,100.0,14.0,36.9,,,hijau
+IGD008,batuk|nyeri perut,3,120.0,80.0,94.0,17.0,,91.0,,kuning
+IGD009,diare|kejang|luka/trauma,48,127.0,95.0,108.0,18.0,37.9,98.0,8.0,merah
+IGD010,nyeri perut,2,126.0,81.0,99.0,21.0,,96.0,,hijau
+IGD011,pusing|sesak napas,24,139.0,94.0,,32.0,,95.0,,merah
+IGD012,diare|nyeri perut|sesak napas,168,149.0,62.0,,17.0,36.7,95.0,,hijau
+IGD013,muntah,120,150.0,71.0,77.0,19.0,40.3,97.0,,kuning
+IGD014,batuk|luka/trauma|muntah,48,127.0,77.0,85.0,17.0,38.2,95.0,15.0,hijau
+IGD015,nyeri dada,5,,,80.0,21.0,37.8,98.0,15.0,hijau
+IGD016,diare,2,148.0,71.0,77.0,,38.0,,15.0,hijau
+IGD017,sesak napas,120,130.0,90.0,93.0,19.0,36.6,95.0,15.0,hijau
+IGD018,kejang|muntah,6,103.0,66.0,93.0,19.0,36.9,95.0,6.0,merah
+IGD019,muntah,3,103.0,70.0,84.0,,,98.0,15.0,hijau
+IGD020,batuk|muntah|penurunan kesadaran,3,127.0,91.0,70.0,21.0,37.0,97.0,15.0,hijau
+IGD021,batuk,72,,,77.0,22.0,,98.0,,hijau
+IGD022,luka/trauma|penurunan kesadaran,2,141.0,69.0,111.0,20.0,,84.0,15.0,merah
+IGD023,batuk|diare,72,124.0,89.0,85.0,17.0,,96.0,,hijau
+IGD024,demam|penurunan kesadaran|sesak napas,24,150.0,76.0,86.0,20.0,,,,hijau
+IGD025,sesak napas,12,118.0,82.0,88.0,20.0,36.5,,,hijau
+IGD026,luka/trauma|muntah,3,,,84.0,22.0,40.3,98.0,14.0,kuning
+IGD027,batuk|nyeri perut,120,143.0,68.0,105.0,15.0,38.4,100.0,,hijau
+IGD028,muntah,48,147.0,81.0,72.0,21.0,38.5,96.0,,hijau
+IGD029,batuk,5,144.0,93.0,105.0,,38.2,90.0,15.0,kuning
+IGD030,batuk|nyeri dada,120,76.0,43.0,93.0,,37.2,,,merah
+IGD031,batuk|diare|nyeri perut,3,100.0,77.0,74.0,16.0,37.5,96.0,,hijau
+IGD032,kejang|nyeri perut|sesak napas,168,,,138.0,16.0,,98.0,,kuning
+IGD033,nyeri perut|penurunan kesadaran|pusing,5,121.0,89.0,90.0,,38.0,97.0,,hijau
+IGD034,muntah|sesak napas,12,132.0,73.0,89.0,,36.8,95.0,7.0,merah
+IGD035,demam|nyeri dada,168,105.0,93.0,78.0,20.0,37.2,97.0,15.0,hijau
+IGD036,diare|nyeri dada|pusing,2,,,98.0,18.0,36.3,98.0,15.0,hijau
+IGD037,diare,120,136.0,85.0,105.0,20.0,36.9,98.0,,hijau
+IGD038,diare,3,191.0,123.0,,19.0,38.2,,,kuning
+IGD039,batuk|demam|diare,48,,,84.0,20.0,39.8,97.0,,kuning
+IGD040,diare|nyeri dada,2,102.0,75.0,108.0,33.0,37.4,99.0,15.0,merah
+IGD041,diare,6,108.0,65.0,84.0,22.0,37.1,97.0,15.0,hijau
+IGD042,kejang,3,102.0,86.0,88.0,17.0,38.5,99.0,,hijau
+IGD043,demam|muntah|sesak napas,168,123.0,95.0,71.0,22.0,38.2,97.0,,hijau
+IGD044,batuk|demam,1,149.0,91.0,79.0,23.0,40.4,95.0,13.0,kuning
+IGD045,muntah,24,115.0,86.0,76.0,15.0,37.5,97.0,15.0,hijau
+IGD046,batuk|demam,168,145.0,70.0,100.0,18.0,39.1,98.0,13.0,kuning
+IGD047,demam|diare,48,123.0,93.0,82.0,15.0,37.9,,,hijau
+IGD048,muntah|pusing|sesak napas,2,,,75.0,14.0,,99.0,,hijau
+IGD049,diare|muntah,5,101.0,71.0,96.0,22.0,37.1,99.0,15.0,hijau
+IGD050,batuk|diare,2,205.0,111.0,84.0,18.0,37.8,96.0,15.0,kuning
+IGD051,demam|diare|nyeri dada,48,,,115.0,18.0,37.9,96.0,8.0,merah
+IGD052,diare|kejang|sesak napas,1,102.0,76.0,78.0,20.0,37.7,,15.0,hijau
+IGD053,demam|pusing,72,120.0,75.0,109.0,17.0,36.9,80.0,15.0,merah
+IGD054,luka/trauma|penurunan kesadaran,5,137.0,82.0,68.0,,,99.0,15.0,hijau
+IGD055,luka/trauma|muntah|penurunan kesadaran,120,113.0,68.0,87.0,21.0,38.0,94.0,,kuning
+IGD056,luka/trauma|muntah|penurunan kesadaran,48,126.0,86.0,,22.0,37.5,,15.0,hijau
+IGD057,demam|penurunan kesadaran|sesak napas,72,135.0,80.0,95.0,22.0,37.1,,15.0,hijau
+IGD058,diare|luka/trauma,6,141.0,86.0,92.0,22.0,38.2,92.0,,kuning
+IGD059,nyeri perut,1,,,68.0,15.0,37.2,100.0,15.0,hijau
+IGD060,pusing,48,147.0,78.0,67.0,14.0,36.9,99.0,,hijau
+IGD061,diare,6,143.0,72.0,76.0,20.0,38.2,99.0,15.0,hijau
+IGD062,batuk|diare,5,142.0,67.0,94.0,,36.6,100.0,,hijau
+IGD063,luka/trauma|nyeri dada|penurunan kesadaran,12,107.0,63.0,115.0,24.0,36.7,99.0,6.0,merah
+IGD064,pusing,6,,,102.0,15.0,36.3,,15.0,hijau
+IGD065,luka/trauma,24,114.0,60.0,66.0,18.0,,100.0,,hijau
+IGD066,batuk|penurunan kesadaran|sesak napas,5,125.0,88.0,79.0,22.0,36.7,95.0,15.0,hijau
+IGD067,diare|luka/trauma,24,124.0,71.0,99.0,21.0,36.8,96.0,,hijau
+IGD068,sesak napas,6,203.0,121.0,,17.0,36.7,99.0,,kuning
+IGD069,luka/trauma|penurunan kesadaran,168,121.0,76.0,135.0,23.0,37.3,98.0,15.0,kuning
+IGD070,demam|penurunan kesadaran,12,,,96.0,16.0,38.4,,15.0,hijau
+IGD071,luka/trauma|pusing|sesak napas,72,132.0,87.0,91.0,17.0,38.2,80.0,,merah
+IGD072,kejang|penurunan kesadaran|sesak napas,3,132.0,85.0,100.0,21.0,40.3,95.0,15.0,kuning
+IGD073,kejang|nyeri perut|pusing,168,121.0,84.0,73.0,15.0,37.4,97.0,15.0,hijau
+IGD074,kejang|nyeri dada,6,145.0,64.0,,18.0,,100.0,15.0,hijau
+IGD075,diare|kejang|nyeri dada,24,124.0,65.0,,17.0,,96.0,15.0,hijau
+IGD076,demam,12,121.0,88.0,145.0,22.0,38.0,99.0,15.0,merah
+IGD077,kejang,72,,,98.0,23.0,,96.0,15.0,hijau
+IGD078,luka/trauma|sesak napas,12,185.0,120.0,77.0,17.0,,97.0,15.0,kuning
+IGD079,muntah,24,146.0,69.0,87.0,18.0,,96.0,,hijau
+IGD080,batuk|demam|luka/trauma,12,127.0,89.0,79.0,20.0,,,,hijau
+IGD081,muntah,168,133.0,80.0,103.0,20.0,37.7,99.0,15.0,hijau
+IGD082,batuk|demam|luka/trauma,3,118.0,68.0,76.0,19.0,38.2,99.0,15.0,hijau
+IGD083,batuk|luka/trauma,2,107.0,77.0,,19.0,,95.0,15.0,hijau
+IGD084,diare|kejang|pusing,3,108.0,73.0,78.0,14.0,37.6,99.0,,hijau
+IGD085,penurunan kesadaran|pusing,2,125.0,92.0,82.0,19.0,37.3,98.0,,hijau
+IGD086,demam|kejang|penurunan kesadaran,12,102.0,66.0,105.0,21.0,,96.0,15.0,hijau
+IGD087,nyeri perut|penurunan kesadaran,5,100.0,60.0,163.0,17.0,38.4,98.0,,merah
+IGD088,nyeri dada|nyeri perut,2,148.0,67.0,102.0,20.0,37.0,98.0,,hijau
+IGD089,penurunan kesadaran,24,140.0,64.0,98.0,14.0,38.6,97.0,15.0,hijau
+IGD090,demam|kejang|luka/trauma,6,,,128.0,19.0,38.3,96.0,15.0,kuning
+IGD091,demam,48,133.0,93.0,81.0,16.0,37.1,100.0,,hijau
+IGD092,nyeri perut,72,102.0,60.0,80.0,14.0,37.3,98.0,15.0,hijau
+IGD093,pusing,2,118.0,79.0,85.0,15.0,37.5,95.0,15.0,hijau
+IGD094,nyeri perut,72,136.0,95.0,76.0,,,95.0,14.0,kuning
+IGD095,diare|penurunan kesadaran|pusing,2,,,89.0,36.0,36.6,98.0,15.0,merah
+IGD096,pusing,48,183.0,100.0,89.0,17.0,38.0,96.0,13.0,kuning
+IGD097,kejang,24,148.0,78.0,80.0,21.0,39.4,96.0,15.0,kuning
+IGD098,diare|luka/trauma|pusing,6,101.0,80.0,103.0,17.0,36.3,97.0,15.0,hijau
+IGD099,batuk|kejang,3,136.0,82.0,84.0,25.0,37.3,95.0,13.0,kuning
+IGD100,diare,168,137.0,66.0,86.0,18.0,,,15.0,hijau
+IGD101,kejang|pusing|sesak napas,3,144.0,72.0,121.0,17.0,38.3,96.0,15.0,kuning
+IGD102,demam|pusing,24,122.0,94.0,,15.0,38.2,,,hijau
+IGD103,pusing|sesak napas,168,138.0,87.0,75.0,14.0,36.4,96.0,,hijau
+IGD104,nyeri dada|nyeri perut,1,110.0,78.0,70.0,21.0,,97.0,15.0,hijau
+IGD105,kejang|nyeri perut,72,138.0,78.0,105.0,23.0,39.7,,13.0,kuning
+IGD106,nyeri dada,24,120.0,77.0,98.0,21.0,,,,hijau
+IGD107,batuk|kejang|penurunan kesadaran,24,102.0,85.0,170.0,19.0,36.4,98.0,,merah
+IGD108,nyeri perut|pusing,72,132.0,70.0,84.0,20.0,37.8,,,hijau
+IGD109,kejang|penurunan kesadaran,3,,,86.0,18.0,38.1,97.0,13.0,kuning
+IGD110,batuk|muntah,24,121.0,71.0,89.0,20.0,39.6,,14.0,kuning
+IGD111,batuk|muntah,24,142.0,87.0,93.0,,37.0,94.0,,kuning
+IGD112,kejang|muntah,48,108.0,92.0,95.0,17.0,39.8,,15.0,kuning
+IGD113,demam|nyeri perut,120,131.0,65.0,73.0,20.0,,98.0,,hijau
+IGD114,nyeri dada,1,118.0,89.0,98.0,22.0,37.0,100.0,15.0,hijau
+IGD115,batuk|kejang|sesak napas,168,141.0,61.0,68.0,15.0,37.2,98.0,,hijau
+IGD116,batuk|muntah|nyeri dada,2,112.0,72.0,81.0,,,97.0,15.0,hijau
+IGD117,batuk|nyeri perut,48,116.0,89.0,68.0,15.0,38.2,95.0,15.0,hijau
+IGD118,demam|pusing,2,115.0,68.0,88.0,23.0,38.0,91.0,15.0,kuning
+IGD119,batuk|luka/trauma,120,127.0,75.0,,19.0,37.8,100.0,15.0,hijau
+IGD120,nyeri dada|penurunan kesadaran,48,107.0,91.0,66.0,15.0,37.2,,15.0,hijau
+IGD121,batuk|diare|penurunan kesadaran,2,105.0,75.0,,30.0,37.5,97.0,13.0,kuning
+IGD122,demam|luka/trauma|penurunan kesadaran,1,137.0,90.0,164.0,18.0,37.8,96.0,,merah
+IGD123,batuk|diare,168,137.0,82.0,97.0,29.0,,97.0,,kuning
+IGD124,luka/trauma|nyeri perut,1,,,102.0,,39.6,99.0,,kuning
+IGD125,batuk|muntah|nyeri perut,48,,,76.0,16.0,38.0,95.0,15.0,hijau
+IGD126,diare|nyeri dada,3,150.0,92.0,90.0,22.0,37.4,79.0,15.0,merah
+IGD127,nyeri dada|pusing,6,149.0,83.0,,,37.2,95.0,7.0,merah
+IGD128,nyeri dada,2,121.0,82.0,77.0,28.0,,98.0,,kuning
+IGD129,batuk|sesak napas,48,189.0,120.0,98.0,22.0,38.0,99.0,14.0,kuning
+IGD130,nyeri dada|nyeri perut,3,103.0,95.0,94.0,22.0,36.4,100.0,15.0,hijau
+IGD131,batuk|diare|pusing,3,120.0,75.0,79.0,20.0,36.9,97.0,,hijau
+IGD132,luka/trauma|nyeri perut|sesak napas,72,123.0,85.0,94.0,39.0,36.6,99.0,,merah
+IGD133,nyeri dada|nyeri perut,6,114.0,62.0,78.0,22.0,,97.0,,hijau
+IGD134,luka/trauma,24,136.0,90.0,125.0,,37.4,96.0,13.0,kuning
+IGD135,batuk|demam|kejang,168,102.0,69.0,68.0,16.0,,96.0,,hijau
+IGD136,batuk,12,138.0,64.0,79.0,20.0,37.1,95.0,,hijau
+IGD137,luka/trauma|pusing|sesak napas,72,123.0,62.0,98.0,,36.8,98.0,15.0,hijau
+IGD138,diare|pusing,2,146.0,83.0,,20.0,,98.0,,hijau
+IGD139,nyeri dada,5,125.0,81.0,100.0,14.0,36.6,100.0,,hijau
+IGD140,demam|penurunan kesadaran|sesak napas,5,70.0,41.0,112.0,24.0,37.8,99.0,15.0,merah
+IGD141,kejang,5,,,81.0,16.0,37.2,95.0,,hijau
+IGD142,kejang|sesak napas,48,109.0,77.0,136.0,19.0,37.7,96.0,15.0,kuning
+IGD143,nyeri perut|penurunan kesadaran,120,149.0,66.0,87.0,40.0,37.7,98.0,15.0,merah
+IGD144,luka/trauma|sesak napas,72,148.0,89.0,80.0,23.0,39.7,99.0,15.0,kuning
+IGD145,diare|penurunan kesadaran|pusing,3,106.0,77.0,95.0,34.0,37.2,98.0,,merah
+IGD146,diare|muntah,12,183.0,111.0,,20.0,37.0,98.0,15.0,kuning
+IGD147,batuk|kejang,120,104.0,65.0,75.0,,36.7,,,hijau
+IGD148,nyeri dada,48,101.0,85.0,113.0,17.0,36.5,80.0,,merah
+IGD149,luka/trauma|muntah|penurunan kesadaran,3,111.0,89.0,105.0,,37.5,100.0,,hijau
+IGD150,penurunan kesadaran,48,100.0,87.0,83.0,17.0,38.1,99.0,,hijau
+IGD151,nyeri perut|pusing,2,108.0,78.0,72.0,21.0,,,,hijau
+IGD152,diare,24,128.0,79.0,97.0,16.0,39.1,96.0,15.0,kuning
+IGD153,demam|diare,168,102.0,95.0,98.0,15.0,36.8,100.0,15.0,hijau
+IGD154,kejang|nyeri dada,12,127.0,85.0,79.0,,,92.0,15.0,kuning
+IGD155,kejang|muntah,72,104.0,93.0,74.0,,36.9,97.0,15.0,hijau
+IGD156,demam|kejang|muntah,12,141.0,80.0,72.0,15.0,37.5,95.0,15.0,hijau
+IGD157,diare|sesak napas,6,146.0,64.0,99.0,17.0,38.3,79.0,15.0,merah
+IGD158,luka/trauma,3,128.0,82.0,100.0,24.0,,97.0,7.0,merah
+IGD159,muntah|sesak napas,5,120.0,61.0,,22.0,37.4,99.0,,hijau
+IGD160,demam|penurunan kesadaran,120,209.0,124.0,76.0,22.0,,95.0,15.0,kuning
+IGD161,batuk,24,136.0,92.0,70.0,17.0,37.2,98.0,,hijau
+IGD162,kejang|luka/trauma|nyeri perut,5,117.0,87.0,85.0,,36.5,98.0,15.0,hijau
+IGD163,demam|muntah|sesak napas,12,119.0,88.0,,14.0,37.0,100.0,15.0,hijau
+IGD164,nyeri dada,24,142.0,83.0,,14.0,36.9,100.0,,hijau
+IGD165,diare|penurunan kesadaran,24,127.0,85.0,119.0,,,99.0,,kuning
+IGD166,kejang|muntah,12,134.0,68.0,78.0,16.0,37.6,100.0,,hijau
+IGD167,sesak napas,12,126.0,79.0,93.0,18.0,36.6,96.0,15.0,hijau
+IGD168,demam|pusing,48,115.0,71.0,82.0,27.0,37.2,95.0,,kuning
+IGD169,batuk|kejang|luka/trauma,168,150.0,62.0,98.0,15.0,37.3,95.0,,hijau
+IGD170,demam|luka/trauma|sesak napas,48,105.0,92.0,,16.0,38.1,100.0,15.0,hijau
+IGD171,penurunan kesadaran,2,146.0,92.0,165.0,22.0,37.5,95.0,,merah
+IGD172,nyeri perut,1,131.0,94.0,162.0,23.0,,99.0,15.0,merah
+IGD173,diare|kejang|muntah,2,106.0,86.0,,16.0,37.8,,15.0,hijau
+IGD174,kejang,168,130.0,78.0,107.0,21.0,36.8,87.0,15.0,merah
+IGD175,batuk|pusing|sesak napas,12,205.0,102.0,75.0,19.0,37.7,,,kuning
+IGD176,penurunan kesadaran,3,,,100.0,,38.2,95.0,,hijau
+IGD177,diare|muntah|nyeri dada,1,126.0,65.0,96.0,17.0,37.1,97.0,,hijau
+IGD178,luka/trauma,168,113.0,62.0,94.0,20.0,37.9,99.0,,hijau
+IGD179,diare,5,122.0,82.0,115.0,23.0,37.7,97.0,13.0,kuning
+IGD180,nyeri dada,24,125.0,71.0,103.0,21.0,37.7,97.0,15.0,hijau
+IGD181,kejang,6,125.0,71.0,86.0,19.0,37.3,95.0,15.0,hijau
+IGD182,luka/trauma|penurunan kesadaran,24,186.0,122.0,80.0,23.0,37.1,,,kuning
+IGD183,kejang|nyeri dada|pusing,12,,,,17.0,38.2,99.0,,hijau
+IGD184,demam|luka/trauma|pusing,6,123.0,95.0,68.0,14.0,37.9,97.0,,hijau
+IGD185,demam|pusing,6,105.0,67.0,95.0,30.0,36.6,98.0,15.0,kuning
+IGD186,luka/trauma|nyeri perut|penurunan kesadaran,6,134.0,83.0,67.0,14.0,37.6,100.0,,hijau
+IGD187,kejang|muntah|sesak napas,12,149.0,60.0,95.0,,37.4,98.0,,hijau
+IGD188,nyeri dada|penurunan kesadaran,2,84.0,45.0,,20.0,36.3,95.0,,merah
+IGD189,nyeri perut|pusing,168,118.0,83.0,98.0,25.0,,97.0,14.0,kuning
+IGD190,batuk|diare,168,134.0,82.0,107.0,20.0,37.0,79.0,15.0,merah
+IGD191,diare|nyeri perut,6,107.0,65.0,94.0,30.0,36.4,99.0,15.0,kuning
+IGD192,batuk|diare,6,149.0,64.0,82.0,14.0,37.1,97.0,,hijau
+IGD193,penurunan kesadaran|sesak napas,48,141.0,60.0,67.0,20.0,36.8,100.0,15.0,hijau
+IGD194,batuk,168,139.0,92.0,,21.0,36.5,,,hijau
+IGD195,nyeri perut|penurunan kesadaran|pusing,2,141.0,79.0,96.0,22.0,38.5,98.0,,hijau
+IGD196,nyeri perut,168,100.0,71.0,105.0,14.0,38.4,,15.0,hijau
+IGD197,demam|diare|nyeri perut,1,111.0,81.0,69.0,15.0,36.9,98.0,15.0,hijau
+IGD198,demam|nyeri perut,3,,,,17.0,38.5,99.0,,hijau
+IGD199,muntah,1,107.0,69.0,95.0,21.0,36.6,100.0,15.0,hijau
+IGD200,batuk|kejang|penurunan kesadaran,168,149.0,67.0,,34.0,36.5,98.0,15.0,merah
+IGD201,demam|nyeri dada,48,126.0,70.0,86.0,17.0,38.3,99.0,15.0,hijau
+IGD202,kejang,3,,,67.0,14.0,38.6,100.0,,hijau
+IGD203,sesak napas,48,150.0,79.0,,26.0,38.4,98.0,,kuning
+IGD204,luka/trauma|sesak napas,168,112.0,77.0,,23.0,37.6,92.0,13.0,kuning
+IGD205,batuk|penurunan kesadaran,2,,,98.0,23.0,37.6,95.0,6.0,merah
+IGD206,nyeri dada|nyeri perut,1,133.0,81.0,91.0,19.0,37.8,,15.0,hijau
+IGD207,kejang,72,111.0,69.0,90.0,40.0,36.5,97.0,,merah
+IGD208,demam|sesak napas,72,121.0,78.0,,18.0,,99.0,15.0,hijau
+IGD209,kejang,72,,,77.0,14.0,,98.0,,hijau
+IGD210,muntah|penurunan kesadaran,72,133.0,88.0,88.0,30.0,36.9,98.0,15.0,kuning
+IGD211,luka/trauma|penurunan kesadaran,1,137.0,79.0,96.0,22.0,38.0,96.0,15.0,hijau
+IGD212,kejang|pusing,6,128.0,81.0,,16.0,38.1,94.0,14.0,kuning
+IGD213,nyeri dada,120,,,85.0,,36.9,100.0,15.0,hijau
+IGD214,batuk|luka/trauma|nyeri dada,24,107.0,68.0,66.0,21.0,37.0,100.0,15.0,hijau
+IGD215,sesak napas,48,,,71.0,14.0,38.1,99.0,,hijau
+IGD216,batuk|demam|diare,72,137.0,83.0,77.0,29.0,38.0,95.0,13.0,kuning
+IGD217,nyeri dada|penurunan kesadaran,2,108.0,91.0,88.0,18.0,37.5,95.0,15.0,hijau
+IGD218,batuk,48,133.0,81.0,96.0,17.0,39.6,98.0,15.0,kuning
+IGD219,diare|penurunan kesadaran,168,125.0,91.0,97.0,18.0,36.6,98.0,,hijau
+IGD220,batuk,72,117.0,74.0,96.0,23.0,39.8,,15.0,kuning
+IGD221,demam|muntah,24,136.0,91.0,,22.0,37.6,98.0,15.0,hijau
+IGD222,diare|pusing,1,120.0,85.0,84.0,27.0,38.2,95.0,13.0,kuning
+IGD223,penurunan kesadaran,168,,,101.0,18.0,37.6,97.0,,hijau
+IGD224,nyeri perut|penurunan kesadaran|pusing,12,141.0,79.0,97.0,18.0,37.2,99.0,15.0,hijau
+IGD225,kejang|pusing|sesak napas,72,123.0,89.0,74.0,17.0,36.6,100.0,15.0,hijau
+IGD226,nyeri perut|penurunan kesadaran,6,111.0,62.0,111.0,,36.4,95.0,7.0,merah
+IGD227,muntah|nyeri dada|penurunan kesadaran,5,107.0,80.0,86.0,20.0,38.1,100.0,,hijau
+IGD228,diare,48,119.0,61.0,103.0,14.0,38.2,100.0,15.0,hijau
+IGD229,muntah,5,128.0,80.0,91.0,14.0,,95.0,,hijau
+IGD230,batuk,168,146.0,69.0,75.0,22.0,39.5,97.0,13.0,kuning
+IGD231,batuk|kejang|nyeri perut,2,112.0,76.0,75.0,,37.2,98.0,15.0,hijau
+IGD232,batuk|nyeri perut,3,67.0,40.0,,19.0,37.1,98.0,,merah
+IGD233,batuk|muntah|sesak napas,72,124.0,77.0,96.0,21.0,,99.0,13.0,kuning
+IGD234,diare|luka/trauma|muntah,24,114.0,82.0,102.0,23.0,39.1,96.0,14.0,kuning
+IGD235,demam|kejang|pusing,5,121.0,61.0,98.0,17.0,37.1,79.0,,merah
+IGD236,demam|nyeri perut|sesak napas,168,108.0,88.0,116.0,22.0,36.5,97.0,14.0,kuning
+IGD237,batuk|nyeri dada,12,112.0,91.0,93.0,20.0,,99.0,,hijau
+IGD238,muntah|nyeri dada|penurunan kesadaran,24,130.0,79.0,74.0,16.0,37.8,97.0,,hijau
+IGD239,nyeri dada|penurunan kesadaran|sesak napas,3,107.0,67.0,88.0,20.0,40.1,98.0,,kuning
+IGD240,diare|muntah|penurunan kesadaran,168,143.0,85.0,84.0,15.0,36.5,95.0,,hijau
+IGD241,penurunan kesadaran|sesak napas,48,117.0,74.0,93.0,25.0,,,15.0,kuning
+IGD242,batuk|pusing,2,141.0,82.0,108.0,,36.3,97.0,6.0,merah
+IGD243,kejang,5,144.0,65.0,95.0,16.0,,96.0,,hijau
+IGD244,muntah|nyeri perut|penurunan kesadaran,12,,,103.0,18.0,,94.0,,kuning
+IGD245,demam|diare,2,128.0,86.0,65.0,17.0,38.2,98.0,,hijau
+IGD246,batuk|diare|sesak napas,72,,,,18.0,37.2,78.0,,merah
+IGD247,batuk|diare|penurunan kesadaran,168,124.0,67.0,76.0,29.0,37.1,96.0,,kuning
+IGD248,batuk,2,119.0,60.0,94.0,19.0,38.6,,15.0,hijau
+IGD249,pusing,3,133.0,67.0,86.0,28.0,,99.0,,kuning
+IGD250,kejang|nyeri dada,24,136.0,78.0,67.0,22.0,36.6,97.0,15.0,hijau
+IGD251,pusing,48,130.0,68.0,,24.0,37.6,98.0,,hijau
+IGD252,kejang,6,141.0,95.0,85.0,19.0,38.3,87.0,15.0,merah
+IGD253,diare,24,133.0,80.0,,18.0,36.4,95.0,15.0,hijau
+IGD254,sesak napas,5,148.0,75.0,96.0,22.0,38.0,98.0,,hijau
+IGD255,muntah,120,128.0,65.0,105.0,22.0,36.7,96.0,15.0,hijau
+IGD256,batuk|muntah|nyeri dada,24,146.0,95.0,82.0,20.0,36.7,99.0,15.0,hijau
+IGD257,luka/trauma|pusing,2,134.0,61.0,93.0,,37.0,98.0,,hijau
+IGD258,batuk|nyeri perut,12,68.0,48.0,80.0,19.0,38.4,,15.0,merah
+IGD259,kejang|luka/trauma|muntah,48,127.0,63.0,85.0,20.0,38.2,98.0,15.0,hijau
+IGD260,nyeri dada|nyeri perut,5,124.0,67.0,136.0,17.0,36.4,98.0,14.0,kuning
+IGD261,muntah,120,,,68.0,22.0,36.3,98.0,15.0,hijau
+IGD262,nyeri dada,2,136.0,68.0,,40.0,37.0,98.0,,merah
+IGD263,diare|sesak napas,72,108.0,72.0,91.0,26.0,37.2,96.0,15.0,kuning
+IGD264,diare|pusing,5,,,88.0,14.0,36.4,95.0,15.0,hijau
+IGD265,sesak napas,3,106.0,61.0,73.0,20.0,37.8,95.0,15.0,hijau
+IGD266,kejang|pusing,5,137.0,72.0,114.0,20.0,38.0,97.0,6.0,merah
+IGD267,diare|luka/trauma,48,,,,20.0,37.7,99.0,,hijau
+IGD268,penurunan kesadaran,72,121.0,87.0,93.0,,37.2,97.0,,hijau
+IGD269,diare,1,112.0,81.0,,,36.8,100.0,,hijau
+IGD270,pusing,5,146.0,73.0,95.0,17.0,,99.0,,hijau
+IGD271,diare|nyeri perut,24,149.0,82.0,84.0,21.0,40.2,99.0,15.0,kuning
+IGD272,demam|penurunan kesadaran|sesak napas,5,123.0,71.0,82.0,20.0,39.7,95.0,15.0,kuning
+IGD273,luka/trauma|nyeri perut|penurunan kesadaran,6,100.0,69.0,93.0,15.0,38.2,99.0,,hijau
+IGD274,batuk|penurunan kesadaran|pusing,168,144.0,66.0,90.0,14.0,36.8,96.0,,hijau
+IGD275,batuk|penurunan kesadaran|sesak napas,2,124.0,81.0,90.0,17.0,37.2,95.0,15.0,hijau
+IGD276,demam|nyeri dada,168,114.0,79.0,139.0,18.0,36.8,95.0,,kuning
+IGD277,penurunan kesadaran|sesak napas,168,106.0,70.0,90.0,36.0,37.2,95.0,15.0,merah
+IGD278,kejang|muntah,48,145.0,94.0,101.0,,36.8,95.0,15.0,hijau
+IGD279,nyeri perut,1,,,84.0,17.0,38.0,96.0,,hijau
+IGD280,luka/trauma,24,126.0,75.0,82.0,30.0,37.4,96.0,,kuning
+IGD281,demam|muntah,5,127.0,71.0,,17.0,36.9,99.0,15.0,hijau
+IGD282,batuk|demam|luka/trauma,3,124.0,89.0,84.0,21.0,,99.0,,hijau
+IGD283,pusing,1,,,81.0,,39.8,97.0,,kuning
+IGD284,penurunan kesadaran|sesak napas,24,133.0,72.0,107.0,18.0,38.0,89.0,,merah
+IGD285,penurunan kesadaran,1,104.0,86.0,,20.0,37.8,100.0,15.0,hijau
+IGD286,kejang|penurunan kesadaran,2,123.0,67.0,87.0,17.0,,90.0,,kuning
+IGD287,kejang|pusing,12,125.0,91.0,130.0,21.0,37.7,98.0,14.0,kuning
+IGD288,batuk,12,88.0,42.0,108.0,19.0,37.6,98.0,,merah
+IGD289,penurunan kesadaran,5,110.0,65.0,86.0,33.0,38.4,95.0,,merah
+IGD290,batuk|luka/trauma,24,,,87.0,,37.0,81.0,15.0,merah
+IGD291,nyeri dada,24,129.0,80.0,,18.0,,98.0,,hijau
+IGD292,pusing|sesak napas,12,,,,35.0,38.1,98.0,,merah
+IGD293,muntah|penurunan kesadaran|sesak napas,168,136.0,68.0,93.0,21.0,36.9,96.0,15.0,hijau
+IGD294,nyeri dada,120,149.0,65.0,152.0,22.0,36.9,98.0,,merah
+IGD295,batuk|pusing,6,111.0,75.0,77.0,28.0,37.2,,,kuning
+IGD296,nyeri dada,72,,,,20.0,37.1,91.0,,kuning
+IGD297,nyeri perut,3,,,92.0,26.0,37.5,97.0,15.0,kuning
+IGD298,demam|kejang|pusing,3,150.0,87.0,89.0,14.0,38.5,96.0,15.0,hijau
+IGD299,demam,6,106.0,93.0,144.0,20.0,37.5,99.0,15.0,merah
+IGD300,diare|muntah|sesak napas,5,150.0,79.0,80.0,23.0,39.8,,,kuning

@@ -1,0 +1,101 @@
+id,keluhan,durasi_jam,td_sistolik,td_diastolik,nadi,rr,suhu,spo2,gcs,triase
+UJI001,demam|penurunan kesadaran,72.0,,,,,,,15.0,hijau
+UJI002,batuk|demam,6.0,116.0,82.0,102.0,,,97.0,15.0,hijau
+UJI003,muntah|nyeri dada|pusing,12.0,78.0,52.0,77.0,,36.4,,,merah
+UJI004,luka/trauma,2.0,115.0,92.0,105.0,,38.5,,15.0,hijau
+UJI005,kejang,6.0,116.0,62.0,92.0,,38.3,,,hijau
+UJI006,diare|kejang,96.0,,,88.0,,,,,hijau
+UJI007,sesak napas,2.0,,,,,,,,hijau
+UJI008,diare|kejang,8.0,138.0,60.0,,20.0,36.5,,,hijau
+UJI009,demam,72.0,,,100.0,,,,,hijau
+UJI010,kejang|pusing,12.0,,,96.0,,36.5,,,hijau
+UJI011,nyeri perut,4.0,,,66.0,,39.8,,,kuning
+UJI012,muntah,2.0,,,,,,,,hijau
+UJI013,kejang|muntah,336.0,,,71.0,,,,15.0,hijau
+UJI014,demam|nyeri dada,336.0,75.0,54.0,,,,,15.0,merah
+UJI015,demam,48.0,,,,,,100.0,,hijau
+UJI016,nyeri dada,96.0,,,100.0,,,,,hijau
+UJI017,luka/trauma,72.0,210.0,110.0,,,,97.0,15.0,kuning
+UJI018,,48.0,,,,25.0,,,15.0,kuning
+UJI019,kejang|luka/trauma,2.0,144.0,87.0,,22.0,36.2,,14.0,kuning
+UJI020,batuk,,149.0,93.0,,35.0,36.5,,15.0,merah
+UJI021,penurunan kesadaran|pusing,96.0,,,,,,99.0,,hijau
+UJI022,demam,6.0,,,,,,,15.0,hijau
+UJI023,kejang|luka/trauma,1.0,,,77.0,,,,15.0,hijau
+UJI024,demam|pusing,4.0,119.0,64.0,77.0,15.0,,,,hijau
+UJI025,diare|luka/trauma,336.0,124.0,81.0,93.0,,36.9,,15.0,hijau
+UJI026,diare|muntah,24.0,,,99.0,,,87.0,,merah
+UJI027,demam,168.0,,,,19.0,,,,hijau
+UJI028,batuk|luka/trauma,168.0,121.0,76.0,,,38.4,,15.0,hijau
+UJI029,muntah,3.0,,,71.0,,36.3,,,hijau
+UJI030,nyeri dada,96.0,,,85.0,18.0,38.4,,,hijau
+UJI031,batuk|kejang|luka/trauma,8.0,112.0,66.0,,22.0,,,,hijau
+UJI032,muntah,24.0,138.0,67.0,,,40.2,99.0,,kuning
+UJI033,sesak napas,2.0,,,,,,,15.0,hijau
+UJI034,batuk,8.0,,,,,38.4,98.0,15.0,hijau
+UJI035,diare,3.0,,,73.0,20.0,,,15.0,hijau
+UJI036,pusing,12.0,140.0,74.0,91.0,15.0,37.4,95.0,,hijau
+UJI037,nyeri dada,48.0,115.0,95.0,,,,,,hijau
+UJI038,nyeri dada,168.0,,,65.0,34.0,,95.0,15.0,merah
+UJI039,kejang|luka/trauma,2.0,,,99.0,,,,,hijau
+UJI040,kejang|muntah|pusing,,,,,,,,15.0,hijau
+UJI041,,72.0,,,,20.0,36.5,,8.0,merah
+UJI042,diare|penurunan kesadaran,72.0,144.0,66.0,,,,,,hijau
+UJI043,pusing,1.0,,,,,37.7,95.0,15.0,hijau
+UJI044,,96.0,,,88.0,,40.3,99.0,15.0,kuning
+UJI045,demam,96.0,139.0,94.0,78.0,,39.7,95.0,,kuning
+UJI046,demam,12.0,,,87.0,19.0,36.5,,15.0,hijau
+UJI047,muntah,168.0,134.0,73.0,,34.0,37.2,96.0,,merah
+UJI048,,12.0,,,,,,97.0,15.0,hijau
+UJI049,kejang|muntah|penurunan kesadaran,96.0,,,87.0,22.0,36.8,96.0,,hijau
+UJI050,demam|pusing,3.0,148.0,82.0,82.0,30.0,36.3,,15.0,kuning
+UJI051,luka/trauma,4.0,,,98.0,15.0,,,,hijau
+UJI052,demam|nyeri dada|pusing,2.0,,,,,,82.0,,merah
+UJI053,,96.0,,,78.0,22.0,,97.0,,hijau
+UJI054,,168.0,87.0,41.0,102.0,,,,,merah
+UJI055,,72.0,,,,18.0,37.8,,,hijau
+UJI056,kejang,2.0,,,77.0,15.0,,95.0,,hijau
+UJI057,nyeri dada,3.0,115.0,60.0,,38.0,,99.0,,merah
+UJI058,demam|luka/trauma,72.0,,,82.0,21.0,36.6,,,hijau
+UJI059,batuk,4.0,,,,,,,,hijau
+UJI060,kejang,48.0,,,85.0,,37.6,,15.0,hijau
+UJI061,nyeri perut,24.0,,,,21.0,,,15.0,hijau
+UJI062,demam|kejang,72.0,107.0,64.0,,14.0,38.5,,,hijau
+UJI063,nyeri dada,8.0,145.0,82.0,105.0,17.0,,96.0,15.0,hijau
+UJI064,,8.0,,,92.0,,,98.0,,hijau
+UJI065,nyeri perut,336.0,,,68.0,,37.5,96.0,15.0,hijau
+UJI066,pusing,48.0,,,90.0,18.0,,,,hijau
+UJI067,kejang,48.0,,,82.0,,37.4,97.0,,hijau
+UJI068,pusing,48.0,,,,,37.7,,15.0,hijau
+UJI069,muntah|penurunan kesadaran,4.0,,,,20.0,,96.0,15.0,hijau
+UJI070,diare|pusing,1.0,,,,,,,15.0,hijau
+UJI071,diare,6.0,,,,15.0,37.6,99.0,,hijau
+UJI072,,72.0,,,76.0,,,96.0,,hijau
+UJI073,batuk,96.0,,,,,,,,hijau
+UJI074,kejang|muntah,72.0,,,,,37.8,,,hijau
+UJI075,batuk,24.0,,,84.0,,,96.0,,hijau
+UJI076,,2.0,,,,,,,,hijau
+UJI077,nyeri dada,336.0,,,,20.0,,,15.0,hijau
+UJI078,muntah|nyeri perut,8.0,,,,25.0,36.6,98.0,15.0,kuning
+UJI079,diare,2.0,,,,,36.8,,,hijau
+UJI080,kejang,1.0,,,82.0,25.0,36.9,,,kuning
+UJI081,muntah,8.0,,,,,,,,hijau
+UJI082,batuk,1.0,,,68.0,17.0,37.0,99.0,15.0,hijau
+UJI083,demam|muntah,6.0,113.0,74.0,,22.0,37.4,96.0,8.0,merah
+UJI084,nyeri perut,96.0,,,87.0,,,99.0,,hijau
+UJI085,luka/trauma,,,,100.0,,,95.0,15.0,hijau
+UJI086,kejang|muntah,336.0,145.0,72.0,72.0,,,,,hijau
+UJI087,muntah|penurunan kesadaran,6.0,132.0,77.0,,,37.2,,,hijau
+UJI088,nyeri perut,2.0,,,,15.0,37.5,,,hijau
+UJI089,,2.0,105.0,90.0,,,,95.0,,hijau
+UJI090,diare|nyeri perut,3.0,,,85.0,20.0,,100.0,,hijau
+UJI091,batuk|kejang|nyeri perut,48.0,125.0,69.0,,,,100.0,,hijau
+UJI092,kejang,72.0,,,77.0,,37.4,,,hijau
+UJI093,batuk,12.0,101.0,80.0,81.0,,38.5,95.0,,hijau
+UJI094,kejang,336.0,,,93.0,22.0,,,,hijau
+UJI095,kejang,8.0,,,,,,,,hijau
+UJI096,demam|luka/trauma,336.0,,,,,,97.0,,hijau
+UJI097,nyeri perut|pusing,24.0,,,,,36.6,,15.0,hijau
+UJI098,batuk|luka/trauma,48.0,70.0,47.0,,18.0,38.1,,,merah
+UJI099,batuk|nyeri dada|nyeri perut,72.0,,,101.0,,,96.0,,hijau
+UJI100,kejang|nyeri perut,4.0,,,100.0,,38.2,,,hijau
